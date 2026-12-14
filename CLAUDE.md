@@ -56,7 +56,7 @@ uv run ruff format src/ tests/
 - Test fixtures (JSON/SARIF samples) are in `tests/fixtures/`.
 - External tool calls (`subprocess.run`) are mocked in tests — never invoke real `bandit`, `pip-audit`, or `gh` in unit tests.
 - Settings are configured via `monkeypatch.setenv()` since `Settings` reads from env vars.
-- Run the full suite after any change: `pytest`.
+- Run `uv run pytest` before finishing a change.
 
 ## Code Style
 
