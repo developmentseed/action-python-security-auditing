@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.1.1](https://github.com/developmentseed/action-python-security-auditing/compare/v1.1.0...v1.1.1) (2026-12-14)
+
+
+### Documentation
+
+* use uv run pytest in the CLAUDE.md test rule ([#108](https://github.com/developmentseed/action-python-security-auditing/issues/108)) ([e814559](https://github.com/developmentseed/action-python-security-auditing/commit/e814559cd7c042d153faf80fcaf4fd7215ba1620))
+
 ## [1.1.0](https://github.com/developmentseed/action-python-security-auditing/compare/v1.0.2...v1.1.0) (2026-10-28)
 
 
